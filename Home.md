@@ -4,7 +4,4 @@ Here, we collect peer-reviewed publications, data sets, processing routines and 
 
 But first, we test if this wiki/github combination is a sustainable framework with OCEAN data as a case study :)
 
-You might be interested in
-*  a [[list of instruments|The list of instruments used during the MOSAiC drift]].
-*  a [[list of peer-reviewed publications|The list of peer-reviewed publications]].
-*  our ongoing summary of [[what we learned from the MOSAiC data so far|Ongoing Science Summary]].
+We provide a [[list of instruments|The list of instruments used during the MOSAiC drift]], a [[list of peer-reviewed publications|The list of peer-reviewed publications]], a summary of the collected [[data sets|The list of data sets]]. If you do not know where to start, we highly recommend our ongoing summary of [[what we learned from the MOSAiC data so far|Ongoing Science Summary]].
