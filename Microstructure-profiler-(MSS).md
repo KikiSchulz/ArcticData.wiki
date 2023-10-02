@@ -8,6 +8,6 @@ The microstructure profiler is a multiparameter probe for measuring micro-scale 
 *  Temperature
 *  Salinity
 *  Dissipation rate of turbulent kinetic energy $\varepsilon$
-*  turbidity
-*  dissolved oxygen
-*  chl-a fluorescence
+*  Turbidity
+*  Dissolved oxygen
+*  Chl-a fluorescence
