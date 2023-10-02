@@ -3,3 +3,5 @@ Welcome to the ArcticData wiki!
 Here, we collect peer-reviewed publications, data sets, processing routines and other resources associated with the MOSAiC campaign to facilitate access to the data and collaboratively work on interdisciplinary studies in the future.
 
 But first, we test if this wiki/github combination is a sustainable framework with OCEAN data as a case study.
+
+We provide a [list of instruments](instrumentation).
