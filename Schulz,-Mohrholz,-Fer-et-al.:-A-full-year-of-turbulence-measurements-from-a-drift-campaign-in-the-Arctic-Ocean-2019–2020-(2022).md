@@ -5,4 +5,4 @@ Ocean turbulent mixing is a key process in the global climate system, regulating
 </p>
 
 Publications using this data set:
-** [[Schulz, K., Kadko, D., Mohrholz, V., Stephens, M., & Fer, I. (2023). Winter vertical diffusion rates in the Arctic Ocean, estimated from 7Be measurements and dissipation rate profiles. Journal of Geophysical Research: Oceans, 128(2), e2022JC019197.|Schulz, Kadko et al.: Winter vertical diffusion rates in the Arctic Ocean, estimated from 7Be measurements and dissipation rate profiles (2023)]]
+*  [[Schulz, K., Kadko, D., Mohrholz, V., Stephens, M., & Fer, I. (2023). Winter vertical diffusion rates in the Arctic Ocean, estimated from 7Be measurements and dissipation rate profiles. Journal of Geophysical Research: Oceans, 128(2), e2022JC019197.|Schulz, Kadko et al.: Winter vertical diffusion rates in the Arctic Ocean, estimated from 7Be measurements and dissipation rate profiles (2023)]]
