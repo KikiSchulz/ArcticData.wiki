@@ -1,15 +1,13 @@
-|     :---:      |     :---:      |
 <p align="center">
     <img src="https://github.com/KikiSchulz/ArcticData/blob/main/figuresWiki/mss-ing.png" alt="Microstructure profiler" width="200px">
 </p>
 <p align="center">
     <em>[[Microstructure Profiler|Microstructure profiler (MSS)]]</em>
 </p>
-|
+
 <p align="center">
-    <img src="https://github.com/KikiSchulz/ArcticData/blob/main/figuresWiki/mss-ing.png" alt="Microstructure profiler" width="200px">
+    <img src="https://github.com/KikiSchulz/ArcticData/blob/main/figuresWiki/75kHzADCP.jpg" alt="Microstructure profiler" width="200px">
 </p>
 <p align="center">
-    <em>[[Microstructure Profiler|Microstructure profiler (MSS)]]</em>
+    <em>[[75kHz long-range ADCP|75kHz long-range ADCP]]</em>
 </p>
-|
