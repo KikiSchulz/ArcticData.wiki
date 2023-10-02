@@ -1,1 +1,1 @@
-(Microstructure Profiler)[Microstructure Profiler (MSS)]
+We used a (Microstructure Profiler)[Microstructure profiler (MSS)]
