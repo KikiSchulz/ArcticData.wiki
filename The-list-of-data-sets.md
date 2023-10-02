@@ -1,1 +1,1 @@
-[[Microstructure profiler (MSS)|[Turbulent microstructure profile (MSS) measurements]]
+[[Microstructure profiler (MSS)|Turbulent microstructure profile (MSS) measurements]]
