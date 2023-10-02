@@ -1,1 +1,1 @@
-Take me [[home?|Home]]
+Take me [[home!|Home]]
