@@ -1,8 +1,8 @@
-Instrument: [[Microstructure Profiler (MSS)|Microstructure Profiler (MSS)]]
+**Instrument:** [[Microstructure Profiler (MSS)|Microstructure Profiler (MSS)]]
 
-Data descriptor: Schulz, K., Mohrholz, V., Fer, I., Janout, M., Hoppmann, M., Schaffer, J., & Koenig, Z. (2022). [A full year of turbulence measurements from a drift campaign in the Arctic Ocean 2019–2020](https://github.com/KikiSchulz/ArcticData/wiki/Schulz%2C-Mohrholz%2C-Fer-et-al.%3A-A-full-year-of-turbulence-measurements-from-a-drift-campaign-in-the-Arctic-Ocean-2019%E2%80%932020-%282022%29). Scientific Data, 9(1), 472.
+**Data descriptor:** Schulz, K., Mohrholz, V., Fer, I., Janout, M., Hoppmann, M., Schaffer, J., & Koenig, Z. (2022). [A full year of turbulence measurements from a drift campaign in the Arctic Ocean 2019–2020](https://github.com/KikiSchulz/ArcticData/wiki/Schulz%2C-Mohrholz%2C-Fer-et-al.%3A-A-full-year-of-turbulence-measurements-from-a-drift-campaign-in-the-Arctic-Ocean-2019%E2%80%932020-%282022%29). Scientific Data, 9(1), 472.
 
-URL: [https://doi.org/10.1594/PANGAEA.961798](https://doi.org/10.1594/PANGAEA.961798)
+**download:** [https://doi.org/10.1594/PANGAEA.961798](https://doi.org/10.1594/PANGAEA.961798)
 
 During the year-long drift expedition MOSAiC (Multidisciplinary drifting Observatory for the Study of Arctic Climate) from September 2019 to September 2020, we obtained an unprecedented data set of vertical turbulent dissipation rate profiles and high resolved hydrodynamic properties, including oxygen concentration and fluorescence, also covering the winter season. Nearly 1,700 individual profiles, covering the upper ocean down to approximately 400~m, were collected on a near-daily base and complemented with several periods of intensified continuous sampling.
 
