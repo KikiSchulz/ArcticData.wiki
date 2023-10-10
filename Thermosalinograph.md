@@ -6,7 +6,7 @@ The thermosalinograph on board Polarstern continuously takes in water through an
 
 <img src="https://github.com/KikiSchulz/ArcticData/blob/main/figuresWiki/thermosalinograph.png" alt="Comparison thermosalinograph temperature and salinity" width="600px">
 
-<em>Time series of (a) temperature and (b) salinity from the thermosalinograph (red) during the MOSAiC drift, in comparison to other, quality-controlled data sources }}</em>
+<em>Time series of (a) temperature and (b) salinity from the thermosalinograph (red) during the MOSAiC drift, in comparison to other, quality-controlled data sources</em>
 </p>
 
 Data channels:
