@@ -1,6 +1,6 @@
 Welcome to our wiki!
 
-Here, we collect resources associated with the MOSAiC campaign, starting with stuff from team OCEAN, to provide an overview and facilitate access. 
+Here, we collect resources associated with the MOSAiC campaign, starting with stuff from team OCEAN, to provide an overview and facilitate access for researchers that work or want to work with the data:
 
 <table align="center" style="margin: 0px auto;">
   <tr>
@@ -16,13 +16,10 @@ Here, we collect resources associated with the MOSAiC campaign, starting with st
  </table>
 
 
-This includes:
-*  peer-reviewed [[publications|The list of peer-reviewed publications]]
-*  [[data sets|The list of data sets]]
-*  a list of [[instruments used|The list of instruments used during the MOSAiC drift]]
+We also aim to share:
 *  processing routines
 *  ideas for future studies
 *  other resources
-to facilitate access to the data, and collaboratively work on interdisciplinary studies in the future.
+to facilitate data analysis, and collaboratively work on interdisciplinary studies in the future.
 
 But first, we test if this wiki/github combination is a sustainable framework with OCEAN data as a case study :)
