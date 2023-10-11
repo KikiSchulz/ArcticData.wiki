@@ -1,4 +1,4 @@
-[[Narrative|Ongoing Science Summary]]
+[[Results so far|Ongoing Science Summary]]
 
 [[Instrumentation|The list of instruments used during the MOSAiC drift]]
 
