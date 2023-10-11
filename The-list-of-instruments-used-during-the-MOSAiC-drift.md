@@ -28,7 +28,7 @@
   </tr>
  </table>
 
-**Autonomous profilers:**
+**Turbulence:**
 <table align="center" style="margin: 0px auto;">
   <tr>
     <th><img src="https://github.com/KikiSchulz/ArcticData/blob/main/figuresWiki/mss-ing.png" alt="Microstructure profiler" width="200px"></th>
@@ -37,21 +37,21 @@
   </tr>
   <tr>
     <th>[[Microstructure Profiler|Microstructure profiler (MSS)]]</th>
+    <th>[[VMP250 upriser|VMP250 upriser]]</th>
     <th>[[AOFB|AOFB]]</th>
-    <th>[[Thermosalinograph|Thermosalinograph]]</th>
   </tr>
  </table>
 
-**More:**
+**Autonomous CTDs in the Distributed Network:**
 <table align="center" style="margin: 0px auto;">
   <tr>
-    <th><img src="https://github.com/KikiSchulz/ArcticData/blob/main/figuresWiki/mss-ing.png" alt="Microstructure profiler" width="200px"></th>
+    <th><img src="https://github.com/KikiSchulz/ArcticData/blob/main/figuresWiki/polarstern.JPG" alt="Polarstern" width="200px"></th>
      <th><img src="https://github.com/KikiSchulz/ArcticData/blob/main/figuresWiki/polarstern.JPG" alt="Polarstern" width="200px"></th>
      <th><img src="https://github.com/KikiSchulz/ArcticData/blob/main/figuresWiki/polarstern.JPG" alt="Polarstern" width="200px"></th>
   </tr>
   <tr>
-    <th>[[Microstructure Profiler|Microstructure profiler (MSS)]]</th>
-    <th>[[AOFB|AOFB]]</th>
-    <th>[[Thermosalinograph|Thermosalinograph]]</th>
+    <th>[[Salinity Ice Tether|Salinity Ice Tether]]</th>
+    <th>[[ITP94|ITP94]]</th>
+    <th>[[IPT111|ITP111]]</th>
   </tr>
  </table>
