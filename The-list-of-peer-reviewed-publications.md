@@ -1,3 +1,9 @@
+**preprints**
+
+Schulz et al. [The Eurasian Arctic Ocean along the MOSAiC drift (2019-2020): An interdisciplinary perspective on properties and processes](https://doi.org/10.31223/X5TT2W)
+
+Kutznetsov et al. [Dynamical reconstruction of the upper-ocean state in the Central Arctic during the winter period of the MOSAiC Expedition](https://egusphere.copernicus.org/preprints/2023/egusphere-2023-1353/)
+
 **2023**
 
 Schulz, K., Kadko, D., Mohrholz, V., Stephens, M., & Fer, I. (2023). [[Winter vertical diffusion rates in the Arctic Ocean, estimated from 7Be measurements and dissipation rate profiles|schulz2023]]. Journal of Geophysical Research: Oceans, 128(2), e2022JC019197.
