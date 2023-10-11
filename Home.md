@@ -4,6 +4,11 @@ Here, we collect resources associated with the MOSAiC campaign, starting with st
 
 <table align="center" style="margin: 0px auto;">
   <tr>
+    <th><img src="https://github.com/KikiSchulz/ArcticData/blob/main/figuresWiki/AL4I8069_MOSAiCLeg4_LiannaNixon.jpg" alt="starting the hydrohole" width="200px"></th>
+     <th><img src="https://github.com/KikiSchulz/ArcticData/blob/main/figuresWiki/AL4I8554_MOSAiCLeg4_LiannaNixon.jpg" alt="inspecting the hydrohole" width="200px"></th>
+     <th><img src="https://github.com/KikiSchulz/ArcticData/blob/main/figuresWiki/AL4I8558_MOSAiCLeg4_LiannaNixon.jpg" alt="done with the hydrohole" width="200px"></th>
+  </tr>
+  <tr>
     <th>[[Instrumentation|The list of instruments used during the MOSAiC drift]]</th>
     <th>[[Data Sets|The list of data sets]]</th>
     <th>[[Publications|The list of peer reviewed publications]]</th>
