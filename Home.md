@@ -18,7 +18,7 @@ Here, we collect resources associated with the MOSAiC campaign, starting with st
 
 We also aim to share:
 *  processing routines
-*  ideas for future studies
+*  ideas for [[future studies|Studies in progress]]
 *  other resources
 to facilitate data analysis, and collaboratively work on interdisciplinary studies in the future.
 
