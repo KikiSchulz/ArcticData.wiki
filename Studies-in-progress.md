@@ -7,6 +7,6 @@ Here, we collect ideas for future studies, interesting observations that have no
   </tr>
   <tr>
     <th>[[Koldewey Seamount|KoldeweySeamount]]</th>
-    <td>contact: [Kirstin Schulz](https://github.com/KikiSchulz) </td>
+    <td>contact: Kirstin Schulz</td>
   </tr>
  </table>
