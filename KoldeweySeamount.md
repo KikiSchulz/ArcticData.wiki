@@ -25,7 +25,7 @@ We calculate the seamounts width and height, and some non-dimensional numbers wh
     <th><img src="https://github.com/KikiSchulz/ArcticData/blob/main/OngoingStudies/KoldeweySeamount/figures/mountgeometry.png" alt="geometry of Koldewey Seamount" width="1000px"></th>
   </tr>
   <tr>
-    <td><em>Figure 2: (a) Zonal and meridional cross-section of Koldewey Seamount based on IBCAO v4.2; (b) stratification expressed as buoyancy frequency squared N<sup>2</sup>.</td>
+    <td><em>Figure 2: (a) Zonal and meridional cross-section of Koldewey Seamount based on IBCAO v4.2; (b) stratification expressed as buoyancy frequency N.</td>
   </tr>
  </table>
 
