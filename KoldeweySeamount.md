@@ -12,7 +12,7 @@ Additional Information: This feature has an oval shape and conical form, and is 
 We calculate the seamounts width and height, and some non-dimensional numbers (Fig. 1).
 <table align="center" style="margin: 0px auto;">
   <tr>
-    <th><img src="https://github.com/KikiSchulz/ArcticData/blob/main/OngoingStudies/KoldeweySeamount/figures/mountgeometry.png" alt="geometry of Koldewey Seamount" width="800px"></th>
+    <th><img src="https://github.com/KikiSchulz/ArcticData/blob/main/OngoingStudies/KoldeweySeamount/figures/mountgeometry.png" alt="geometry of Koldewey Seamount" width="1000px"></th>
   </tr>
   <tr>
     <td><em>Figure 1: (a) Zonal and meridional cross-section of Koldewey Seamount based on IBCAO v4.2; (b) stratification expressed as buoyancy frequency squared N<sup>2</sup>.</td>
