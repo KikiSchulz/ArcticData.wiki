@@ -1,4 +1,4 @@
-<table>
+<table class="center">
   <tr>
     <th><img src="https://github.com/KikiSchulz/ArcticData/blob/main/figuresWiki/mss-ing.png" alt="Microstructure profiler" width="200px"></th>
      <th><img src="https://github.com/KikiSchulz/ArcticData/blob/main/figuresWiki/75kHzADCP.jpg" alt="75kHz ADCP" width="200px"></th>
