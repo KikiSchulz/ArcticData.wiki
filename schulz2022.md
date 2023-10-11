@@ -5,8 +5,3 @@
 <p align="center">
 <img src="https://github.com/KikiSchulz/ArcticData/blob/main/figuresWiki/mss-ing.png" alt="Operating a microstructure profiler and examples of turbulence data." width="600px">
 </p>
-
-**Publications using this data set:**
-*  Schulz, K., Kadko, D., Mohrholz, V., Stephens, M., & Fer, I. (2023). [[Winter vertical diffusion rates in the Arctic Ocean, estimated from 7Be measurements and dissipation rate profiles. Journal of Geophysical Research: Oceans, 128(2), e2022JC019197.|schulz2023]]
-*  Fer, I., Baumann, T. M., Koenig, Z., Muilwijk, M., and Tippenhauer, S. (2022). [Upper-Ocean Turbulence Structure and Ocean-Ice Drag Coefficient Estimates Using an Ascending Microstructure Profiler During the MOSAiC Drift.](https://github.com/KikiSchulz/ArcticData/wiki/fer2022) Journal of Geophysical Research: Oceans, 127(9), e2022JC018751.
-*  Kawaguchi, Y., Koenig, Z., Nomura, D., Hoppmann, M., Inoue, J., and Fang, Y.-C. (2022). [Turbulent Mixing during Late Summer in the Ice–Ocean Boundary Layer in the Central Arctic Ocean: Results from the MOSAiC Expedition](https://github.com/KikiSchulz/ArcticData/wiki/kawaguchi2022). Journal of Geophysical Research: Oceans, 127.
