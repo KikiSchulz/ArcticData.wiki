@@ -7,6 +7,6 @@ Here, we collect ideas for future studies, interesting observations that have no
   </tr>
   <tr>
     <th>[[Koldewey Seamount|KoldeweySeamount]]</th>
-    <td>contact: Kirstin Schulz</td>
+    <td>contact: Kirstin Schulz; resource: [poster](https://github.com/KikiSchulz/ArcticData/blob/main/OngoingStudies/KoldeweySeamount/poster/KoldeweySeamount.pdf)</td>
   </tr>
  </table>
