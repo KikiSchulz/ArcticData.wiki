@@ -17,7 +17,7 @@
 
 <table align="center" style="margin: 0px auto;">
   <tr>
-    <th><img src="https://github.com/KikiSchulz/ArcticData/blob/main/figuresWiki/polarstern.JPG" alt="Polarstern" width="200px"></th>
+    <th><img src="https://github.com/KikiSchulz/ArcticData/blob/main/figuresWiki/GOPR0609.JPG" alt="Polarstern" width="200px"></th>
      <th><img src="https://github.com/KikiSchulz/ArcticData/blob/main/figuresWiki/polarstern.JPG" alt="Polarstern" width="200px"></th>
      <th><img src="https://github.com/KikiSchulz/ArcticData/blob/main/figuresWiki/polarstern.JPG" alt="Polarstern" width="200px"></th>
   </tr>
