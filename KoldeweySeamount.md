@@ -10,6 +10,14 @@ According to the [GEBCO Undersea Feature Names Gazetteer](https://www.gebco.net/
 Additional Information: This feature has an oval shape and conical form, and is oriented NW to SE. Surveyed during Expeditions ARK-XIII/3, 1997, ARK-XV/2, 1999 and ARK-XVIII/2, 2002 (T. Hartmann). Minimum Depth (m): 2079; Maximum Depth (m): 3600; Total Relief (m): 1521; Dimension/Size: 20 km x 40 km.
 
 We calculate the seamounts width and height, and some non-dimensional numbers (Fig. 1).
+<table align="center" style="margin: 0px auto;">
+  <tr>
+    <th><img src="https://github.com/KikiSchulz/ArcticData/blob/main/OngoingStudies/KoldeweySeamount/figures/mountgeometry.png" alt="geometry of Koldewey Seamount" width="600px"></th>
+  </tr>
+  <tr>
+    <td><em>Figure 1: (a) Zonal and meridional cross-section of Koldewey Seamount based on IBCAO v4.2; (b) stratification expressed as buoyancy frequency squared N<sup>2</sup>.</td>
+  </tr>
+ </table>
 
 
 
