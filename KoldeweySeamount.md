@@ -29,6 +29,14 @@ We calculate the seamounts width and height, and some non-dimensional numbers wh
   </tr>
  </table>
 
-
+Maximum current velocities (depth averaged over the upper 400m) range from ~0.2 ms<sup>-1</sup> before and after the floe rotation event, to up to 1 ms<sup>-1</sup> during the middle of first rotation, and are still enhanced at ~0.8 ms<sup>-1</sup> at the subsequent second rotation. Velocity peaks are semidiurnal, the current is directed near-steadily towards southerly, southwesterly directions (Fig. 3a). Peaks in vertical shear (depth averaged over the upper 400m) are already visible during the onset of the rotation, one semi-diurnal cycle before the mean velocities peaked (Fig 3b).
+<table align="center" style="margin: 0px auto;">
+  <tr>
+    <th><img src="https://github.com/KikiSchulz/ArcticData/blob/main/OngoingStudies/KoldeweySeamount/figures/depthavg_adcp.png" alt="geometry of Koldewey Seamount" width="1000px"></th>
+  </tr>
+  <tr>
+    <td><em>Figure 3: (a) Depth-averaged current velocity (black) and direction (blue dots), and the heading of the floe (blue line). (b) Depth-averaged zonal and meridional shear squared.</td>
+  </tr>
+ </table>
 
 
