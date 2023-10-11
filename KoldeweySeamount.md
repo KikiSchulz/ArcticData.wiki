@@ -11,7 +11,7 @@ On July 24/25, 2020, at 80°N 1°W, the MOSAiC floe - which was oriented steadil
     <th><img src="https://github.com/KikiSchulz/ArcticData/blob/main/OngoingStudies/KoldeweySeamount/figures/map_heading.png" alt="geometry of Koldewey Seamount" width="600px"></th>
   </tr>
   <tr>
-    <td><em>Figure 1: Drift track (blue) along the Koldewey Seamount (brown triangle), with measurements from the [[Polarstern CTD|Polarstern CTD]] indicated as white starts, and [[microstructure measurements|Microstructure profiler (MSS)]] as white circles. Red arrows indicate the heading of the floe, based on the GPS compass of the [[long-range ADCP|75kHz long range ADCP]].</td>
+    <td><em>Figure 1: Drift track (blue) along the Koldewey Seamount (brown triangle), with measurements from the [[Polarstern CTD|Polarstern CTD]] indicated as white squares, and [[microstructure measurements|Microstructure profiler (MSS)]] as white circles. Red arrows indicate the heading of the floe, based on the GPS compass of the [[long-range ADCP|75kHz long range ADCP]]. White stars indicate the start of a new day as indicated.</td>
   </tr>
  </table>
 
