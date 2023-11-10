@@ -55,3 +55,12 @@
     <th>[[IPT111|ITP111]]</th>
   </tr>
  </table>
+
+<table align="center" style="margin: 0px auto;">
+  <tr>
+    <th><img src="https://github.com/KikiSchulz/ArcticData/blob/main/figuresWiki/polarstern.JPG" alt="Polarstern" width="200px"></th>
+  </tr>
+  <tr>
+    <th>[[UiB CTDs|UiB CTDs]]</th>
+  </tr>
+ </table>
