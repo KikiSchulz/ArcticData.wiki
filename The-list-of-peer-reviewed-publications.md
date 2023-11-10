@@ -4,7 +4,15 @@ Schulz et al. [The Eurasian Arctic Ocean along the MOSAiC drift (2019-2020): An 
 
 Kutznetsov et al. [Dynamical reconstruction of the upper-ocean state in the Central Arctic during the winter period of the MOSAiC Expedition](https://egusphere.copernicus.org/preprints/2023/egusphere-2023-1353/)
 
+Heuze et al. [A year of transient tracers chlorofluorocarbon 12 and sulfur hexafluoride, noble gases helium and neon, and tritium in the Arctic Ocean from the MOSAiC expedition (2019–2020)](https://essd.copernicus.org/preprints/essd-2023-232/)
+
 **2023**
+
+Baumann, T. M., Fer, I., Schulz, K., & Mohrholz, V. (2023). [[Validating Finescale Parameterizations for the Eastern Arctic Ocean Internal Wave Field|baumann2023]]. Journal of Geophysical Research: Oceans, 128(11), e2022JC018668.
+
+Karam, S., Heuzé, C., Müller, V., & Zheng, Y. (2023).[[ Recirculation of Canada Basin Deep Water in the Amundsen Basin, Arctic|karam2023]]. Journal of Physical Oceanography, 53(11), 2559-2574.
+
+Smith, M. M., Angot, H., Chamberlain, E. J., Droste, E. S., Karam, S., Muilwijk, M., Webb, A., Archer, S., Beck, I., Blomquist, B., Bowman, J., Boyer, M., Bozzato, D., Chierici, M., Creamean, J., D’Angelo, A., Delille, B., Fer, I., Fong, A., Fransson, A., Fuchs, N., Gardner, J., Granskog, M., Hoppe, C., Hoppema, M., Hoppmann, M., Mock, T., Muller, S., Müller, O., Nicolaus, M., Nomura, D., Petäjä, T., Salganik, E., Schmale, J., Schmidt, K., Schulz, K., Shupe, M., Stefels, J., Thielke, L., Tippenhauer, S., Ulfsbo, A., van Leeuwe, M., Webster, M., Yoshimura, M. & Zhan, L. (2023). [[Thin and transient meltwater layers and false bottoms in the Arctic sea ice pack — Recent insights on these historically overlooked features|smith2023]]. Elem Sci Anth, 11(1).
 
 Schulz, K., Kadko, D., Mohrholz, V., Stephens, M., & Fer, I. (2023). [[Winter vertical diffusion rates in the Arctic Ocean, estimated from 7Be measurements and dissipation rate profiles|schulz2023]]. Journal of Geophysical Research: Oceans, 128(2), e2022JC019197.
 
