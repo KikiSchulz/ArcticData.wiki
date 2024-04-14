@@ -1,6 +1,6 @@
 Welcome to our wiki!
 
-Here, we collect resources associated with the MOSAiC campaign, starting with stuff from team OCEAN, to provide an overview and facilitate access for researchers that work or want to work with the data:
+Here, we collect resources associated with the MOSAiC campaign, starting with team OCEAN, to provide an overview and facilitate access for researchers that work or want to work with the data.
 
 <table align="center" style="margin: 0px auto;">
   <tr>
@@ -20,6 +20,6 @@ We also aim to share:
 *  processing routines
 *  ideas for [[future studies|Studies in progress]]
 *  other resources
-to facilitate data analysis, and collaboratively work on interdisciplinary studies in the future.
+to facilitate data analysis, and collaboratively work on interdisciplinary studies in the future. We also hope to expand beyond MOSAiC, and collect and share resources from other Arctic expeditions and research efforts.
 
 But first, we test if this wiki/github combination is a sustainable framework with OCEAN data as a case study :)
